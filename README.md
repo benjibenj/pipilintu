@@ -116,4 +116,4 @@ own. Deployed on [Vercel](https://vercel.com) from `main`.
 Film produced in collaboration with [Solidream](https://solidream.net/).
 Photos © their authors, including Télio Nouraud. Please don't reuse the photos
 or texts without asking — contact
-[pipilintuexpedition@gmail.com](mailto:pipilintuexpedition@gmail.com).
+[expeditionpipilintu@gmail.com](mailto:expeditionpipilintu@gmail.com).
