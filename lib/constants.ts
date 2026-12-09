@@ -3,7 +3,7 @@ export const TALLY_FORM_URL = "https://tally.so/r/obvllX"
 
 /** Social and contact links from pipilintu.com */
 export const CONTACT = {
-  email: "pipilintuexpedition@gmail.com",
+  email: "expeditionpipilintu@gmail.com",
   instagram: "https://www.instagram.com/baboune_lowtech",
   whatsapp: "https://wa.me/33634735406",
 } as const
