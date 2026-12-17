@@ -27,6 +27,13 @@
 #  ⚠ Keep the two spaces before each field name, as below.
 #  Lines starting with # are comments and are ignored by the site.
 # ─────────────────────────────────────────────────────────────────────────────
+- date: 2027-03-19
+  event: Festival les clés de l'aventure 
+  venue : Espace Claretiere 
+  city: 38120 Fontanil-Cornillon
+  link: https://lesclefsdelaventure.com/
+
+
 
 - date: 2026-11-08
   time: 14:30
